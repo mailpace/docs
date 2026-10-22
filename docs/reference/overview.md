@@ -15,6 +15,7 @@ Send a request using any HTTP library you like, including the right headers and 
 MailPace API endpoints:
 
 - Send email: [https://app.mailpace.com/api/v1/send](/reference/send)
+- Email status: [https://app.mailpace.com/api/v1/domains/:domain_id/emails/:id](/reference/email-status)
 - Domains API: [https://app.mailpace.com/api/v1/domains](/reference/domains)
 
 ## Versioning

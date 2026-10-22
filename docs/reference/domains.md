@@ -6,7 +6,7 @@ sidebar_label: Domains
 
 ## Domains API
 
-The Domains API lets you list, create, update, and verify domains over HTTPS.
+The Domains API lets you list, create, update, and verify domains over HTTPS. To check the delivery status of an email sent from one of your domains, see the [Email Status API](/reference/email-status).
 
 Base URL: `https://app.mailpace.com/api/v1/domains`
 

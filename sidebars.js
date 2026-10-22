@@ -14,7 +14,12 @@ module.exports = {
       'reference/authentication',
       'reference/headers',
       'reference/send',
-      'reference/domains',
+      {
+        type: 'category',
+        label: 'Domains',
+        link: { type: 'doc', id: 'reference/domains' },
+        items: ['reference/email-status']
+      },
       'reference/responses'
     ]
   },

@@ -76,3 +76,16 @@ Including files with an extension other than the above will return an error. If 
 > File names must not contain more than one full stop (period) `.` in them, including the extension. For example (`image.001.jpeg` is invalid)
 
 For unusual file types or large attachments we **strongly recommend using an external service to host files and send a link to those files in the email**. This will be much faster, and tends to be a far more scalable approach.
+
+## Response
+
+On success, the email is queued and the response contains its ID and current status:
+
+```json
+{
+  "id": 456,
+  "status": "queued"
+}
+```
+
+Use the returned `id` to check the email's delivery status, bounce reason, or deferral details with the [Email Status API](/reference/email-status).

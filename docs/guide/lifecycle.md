@@ -17,3 +17,5 @@ When you send an email through our API, SMTP server or other integrations, the e
 | Deferred | The addressed SMTP server has responded with a temporary error and the email will retry delivery periodically for up to 48 hours. Deferred details will appear below the email in the dashboard, with details of the reason for deferral and next retry time |
 | Bounced | Email has been rejected by the SMTP server. This could be due to a mistyped email address, a spam or other rejection from the server, or any other permanent error. Bounce reports will appear below the email in the dashboard, with details of the bounce status and reason |
 | Spam | Our internal spam filter has flagged this as suspected spam, and it cannot be sent through our API |
+
+You can retrieve an email's current status, bounce reason, and deferral details programmatically with the [Email Status API](/reference/email-status).

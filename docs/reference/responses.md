@@ -9,7 +9,7 @@ sidebar_label: Responses
 
 | HTTP Status Code      | Message Contents    | Details     |
 | :------------- | :---------- | :----------- |
-|  200 | ```{"id": Integer, "status": String}``` | We have accepted the email and are queuing it for delivery. The ID is our internal email ID, the status will always be "pending"   |
+|  200 | ```{"id": Integer, "status": String}``` | We have accepted the email and are queuing it for delivery. The ID is our internal email ID, the status will always be "queued"   |
 |  400 | ```{"error":"Invalid API Token"} ``` | We can't match your API token to a Domain |
 |  400 | ```{"error":"Email from address not parseable"}``` | Our API is unable to parse the email address you are sending from |
 |  400 | ```{"errors":{"to":["undefined field"]}}``` | You did not include a `To` field in your request |
