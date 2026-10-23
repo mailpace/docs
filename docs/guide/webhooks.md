@@ -16,7 +16,7 @@ Webhooks are sent as JSON POST requests, with a Content-Type of `application/jso
 
 Webhooks can be disabled using the toggle buttons next to each webhook. 
 
-If a webhook endpoint fails with a connection error or general HTTP error it will be disabled automatically and must be re-enabled using the toggle. For temporary errors (such as TLS errors where a certificate was not renewed or Timeout errors) the webhook will be retried up to ten times at varying intervals, until it is eventually disabled.
+If a webhook request receives a non-2xx response (including 5xx errors) or hits a TLS error, the webhook is retried up to ten times at increasing intervals.
 
 ## Events
 
