@@ -10,6 +10,19 @@ In order to send emails with us you must verify ownership of your chosen domain.
 
 You will be guided through DKIM verification during the onboarding process. If you need to re-verify your domain (for example after changing DNS providers), you can complete the process again by accessing the Verification page under your Domain.
 
+### Long DKIM records
+
+New domains are issued 2048-bit DKIM keys. The public key in the TXT record is longer than the 255 character limit for a single DNS string, so some DNS providers require the value to be split into multiple quoted strings within one TXT record, for example:
+
+```
+"v=DKIM1; t=s; h=sha256; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8A..."
+"iQ...rest of the key..."
+```
+
+If your DNS provider requires this, use the value in the "DNS provider limits TXT values to 255 characters?" section on the Verification page. Add it as multiple quoted strings within a single TXT record, not as multiple separate TXT records.
+
+Domains created before this change keep their existing 1024-bit keys and do not need any DNS changes.
+
 ## Advanced Verification
 
 To improve deliverability rates you can enable [DMARC validation](https://en.wikipedia.org/wiki/DMARC), which is an additional check used to tie SPF and DKIM together into a Domain policy. 
