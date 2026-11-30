@@ -69,11 +69,13 @@ That the content field (the attachment itself) should be a base64 encoded string
 
 Only the following attachment extensions are supported, see [here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types) for their corresponding ContentTypes:
 
-`jpeg`, `jpg`, `png`, `gif`, `txt`, `pdf`, `docx`, `xlsx`, `pptx`, `csv`, `att`, `ics`, `ical`, `html`, `zip`, `auf`, `xml`, `dwg`
+`jpeg`, `jpg`, `png`, `gif`, `webp`, `heic`, `heif`, `svg`, `bmp`, `tif`, `tiff`, `txt`, `pdf`,
+`doc`, `docx`, `xls`, `xlsx`, `ppt`, `pptx`, `odt`, `ods`, `odp`, `rtf`, `pages`, `numbers`, `key`,
+`csv`, `tsv`, `md`, `json`, `xml`, `att`, `ics`, `ical`, `html`, `eml`, `msg`, `epub`, `vcf`,
+`zip`, `7z`, `rar`, `tar`, `gz`, `tgz`, `bz2`, `mp3`, `mp4`, `mov`, `wav`, `aiff`, `m4a`, `ogg`, `webm`,
+`auf`, `dwg`, `pkpass`
 
 Including files with an extension other than the above will return an error. If you need to send an attachment type that is not specified in the list above, contact our Support team.
-
-> File names must not contain more than one full stop (period) `.` in them, including the extension. For example (`image.001.jpeg` is invalid)
 
 For unusual file types or large attachments we **strongly recommend using an external service to host files and send a link to those files in the email**. This will be much faster, and tends to be a far more scalable approach.
 
